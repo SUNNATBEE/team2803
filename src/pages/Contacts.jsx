@@ -1,10 +1,13 @@
-/** Vazifa: Sohiba — docs/Contacts.md */
+import React from 'react'
+import ContactHero from '../components/ContactHero'
+import Sectioncontact from '../components/Sectioncontact'
+
 const Contacts = () => {
   return (
-    <section>
-      <h1 className="text-2xl font-bold text-gray-900">Контакты</h1>
-      <p className="mt-2 text-gray-500">Vazifa: Sohiba — docs/Contacts.md</p>
-    </section>
+    <div>
+      <ContactHero/>    
+      <Sectioncontact/>    
+    </div>
   )
 }
 
